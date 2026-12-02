@@ -1,0 +1,201 @@
+Record_ID,Report_Type,Item_Description,Color_or_Identifying_Feature,Category,Last_Seen_or_Found_Location,Date_Reported,Reporter_Name,Reporter_Email,Status
+LF001,Lost,Yellow Pencil case,Yellow,Pencil case,"Block A, Room 204",03-10-2026,Rohan Mishra,rohan.mishra001@example.com,Reported
+LF002,Lost,Red USB drive,Red,USB drive,Lecture Hall 1,14-09-2026,Kabir Singh,kabir.singh002@example.com,Reported
+LF003,Lost,Green Notebook,Green,Notebook,Bus stop near Gate 1,30-09-2026,Aanya Singh,aanya.singh003@example.com,Under review
+LF004,Lost,White with name tag Lab coat,White with name tag,Lab coat,Hostel reception,06-10-2026,Aanya Kumar,aanya.kumar004@example.com,Reported
+LF005,Lost,Black Calculator,Black,Calculator,"Block B, Room 204",06-10-2026,Vivaan Verma,vivaan.verma005@example.com,Reported
+LF006,Found,Black grip Cricket bat,Black grip,Cricket bat,"Library, 2nd floor",12-10-2026,Myra Verma,myra.verma006@example.com,Returned
+LF007,Lost,Blue Raincoat,Blue,Raincoat,"Block B, Room 112",09-09-2026,Sara Kapoor,sara.kapoor007@example.com,Claimed
+LF008,Lost,Wood Cricket bat,Wood,Cricket bat,Bus stop near Gate 2,06-07-2026,Nisha Verma,nisha.verma008@example.com,Reported
+LF009,Lost,White Power bank,White,Power bank,"Block A, Room 204",18-08-2026,Simran Kumar,simran.kumar009@example.com,Reported
+LF010,Found,Black key fob Keys,Black key fob,Keys,Bus stop near Gate 2,27-07-2026,Aman Chopra,aman.chopra010@example.com,Waiting for owner
+LF011,Lost,Yellow Pencil case,Yellow,Pencil case,Design studio,07-09-2026,Reyansh Mehta,reyansh.mehta011@example.com,Reported
+LF012,Lost,Grey Calculator,Grey,Calculator,"Block B, Room 204",26-09-2026,Neha Sharma,neha.sharma012@example.com,Claimed
+LF013,Found,Green Notebook,Green,Notebook,"Block A, Room 204",21-08-2026,Aman Reddy,aman.reddy013@example.com,Waiting for owner
+LF014,Found,Transparent case Engineering drawing set,Transparent case,Engineering drawing set,Bus stop near Gate 1,28-07-2026,Riya Chopra,riya.chopra014@example.com,Waiting for owner
+LF015,Found,White Lab coat,White,Lab coat,"Block A, Room 101",18-07-2026,Myra Patel,myra.patel015@example.com,Returned
+LF016,Found,Paperback Library book,Paperback,Library book,Science Block,13-09-2026,Rohan Malhotra,rohan.malhotra016@example.com,Waiting for owner
+LF017,Lost,Blue and silver Lunch flask,Blue and silver,Lunch flask,Main auditorium,15-07-2026,Kunal Chopra,kunal.chopra017@example.com,Under review
+LF018,Lost,Navy blue Umbrella,Navy blue,Umbrella,Science Block,19-08-2026,Reyansh Malhotra,reyansh.malhotra018@example.com,Under review
+LF019,Lost,Grey Calculator,Grey,Calculator,Design studio,26-09-2026,Riya Malhotra,riya.malhotra019@example.com,Reported
+LF020,Found,Blue Tiffin bag,Blue,Tiffin bag,"Block B, Room 112",15-07-2026,Reyansh Sharma,reyansh.sharma020@example.com,Waiting for owner
+LF021,Found,Paperback Library book,Paperback,Library book,Hostel common room,03-09-2026,Aman Verma,aman.verma021@example.com,Waiting for owner
+LF022,Found,10000 mAh label Power bank,10000 mAh label,Power bank,Bus stop near Gate 1,16-10-2026,Dev Gupta,dev.gupta022@example.com,Waiting for owner
+LF023,Lost,Wood Cricket bat,Wood,Cricket bat,"Block B, Room 204",15-09-2026,Ananya Kumar,ananya.kumar023@example.com,Reported
+LF024,Lost,Blue case Engineering drawing set,Blue case,Engineering drawing set,"Block A, Room 101",08-07-2026,Kabir Verma,kabir.verma024@example.com,Claimed
+LF025,Lost,Hardcover Library book,Hardcover,Library book,Sports ground,06-10-2026,Rohan Chopra,rohan.chopra025@example.com,Claimed
+LF026,Lost,Stainless steel Lunch flask,Stainless steel,Lunch flask,Maths classroom,03-08-2026,Aanya Singh,aanya.singh026@example.com,Claimed
+LF027,Lost,Foldable Raincoat,Foldable,Raincoat,"Block B, Room 112",30-09-2026,Priya Chopra,priya.chopra027@example.com,Reported
+LF028,Found,Black grip Cricket bat,Black grip,Cricket bat,"Block A, Room 101",16-07-2026,Arjun Sharma,arjun.sharma028@example.com,Waiting for owner
+LF029,Lost,Transparent Folder,Transparent,Folder,"Block A, Room 101",14-09-2026,Yash Chopra,yash.chopra029@example.com,Reported
+LF030,Lost,Black Wallet,Black,Wallet,College garden,05-07-2026,Ishaan Singh,ishaan.singh030@example.com,Reported
+LF031,Found,Grey Calculator,Grey,Calculator,Sports ground,28-07-2026,Aman Reddy,aman.reddy031@example.com,Waiting for owner
+LF032,Lost,Blue Folder,Blue,Folder,Lecture Hall 3,09-10-2026,Dev Verma,dev.verma032@example.com,Claimed
+LF033,Found,Red USB drive,Red,USB drive,Lecture Hall 1,15-08-2026,Manav Mishra,manav.mishra033@example.com,Waiting for owner
+LF034,Lost,Navy blue Wallet,Navy blue,Wallet,Science Block,08-07-2026,Kunal Kapoor,kunal.kapoor034@example.com,Under review
+LF035,Lost,Silver USB drive,Silver,USB drive,Sports ground,25-07-2026,Aanya Gupta,aanya.gupta035@example.com,Reported
+LF036,Lost,White Calculator,White,Calculator,Lecture Hall 2,10-07-2026,Manav Malhotra,manav.malhotra036@example.com,Claimed
+LF037,Lost,Silver USB drive,Silver,USB drive,Workshop,12-07-2026,Sana Gupta,sana.gupta037@example.com,Claimed
+LF038,Found,Black Umbrella,Black,Umbrella,College garden,28-07-2026,Meera Gupta,meera.gupta038@example.com,Waiting for owner
+LF039,Found,Black Laptop charger,Black,Laptop charger,Workshop,03-08-2026,Reyansh Patel,reyansh.patel039@example.com,Returned
+LF040,Found,Navy blue Umbrella,Navy blue,Umbrella,Computer Lab 2,20-07-2026,Meera Reddy,meera.reddy040@example.com,Waiting for owner
+LF041,Lost,Paperback Library book,Paperback,Library book,"Block B, Room 204",04-10-2026,Krish Joshi,krish.joshi041@example.com,Reported
+LF042,Lost,Grey Backpack,Grey,Backpack,Library entrance,04-09-2026,Kabir Reddy,kabir.reddy042@example.com,Claimed
+LF043,Lost,Plastic Student ID card,Plastic,Student ID card,Cafeteria,21-08-2026,Krish Singh,krish.singh043@example.com,Returned
+LF044,Lost,Transparent Folder,Transparent,Folder,Library entrance,18-09-2026,Krish Reddy,krish.reddy044@example.com,Reported
+LF045,Found,Navy blue Backpack,Navy blue,Backpack,Bus stop near Gate 2,27-07-2026,Sana Patel,sana.patel045@example.com,Returned
+LF046,Found,Black Laptop charger,Black,Laptop charger,"Block B, Room 204",28-08-2026,Aman Verma,aman.verma046@example.com,Under review
+LF047,Lost,Green Water bottle,Green,Water bottle,Sports ground,10-07-2026,Aditya Gupta,aditya.gupta047@example.com,Reported
+LF048,Lost,Blue Raincoat,Blue,Raincoat,Engineering Block lobby,01-08-2026,Reyansh Kapoor,reyansh.kapoor048@example.com,Reported
+LF049,Found,Round frame Spectacles,Round frame,Spectacles,Hostel reception,17-09-2026,Aarav Chopra,aarav.chopra049@example.com,Claimed
+LF050,Lost,Slim stylus Drawing tablet pen,Slim stylus,Drawing tablet pen,"Block A, Room 204",18-07-2026,Ananya Mishra,ananya.mishra050@example.com,Reported
+LF051,Found,Black frame Spectacles,Black frame,Spectacles,Admin building lobby,06-08-2026,Arjun Singh,arjun.singh051@example.com,Waiting for owner
+LF052,Found,Over-ear Headphones,Over-ear,Headphones,Lecture Hall 3,03-09-2026,Aman Kapoor,aman.kapoor052@example.com,Waiting for owner
+LF053,Found,Black Wallet,Black,Wallet,"Block A, Room 204",15-10-2026,Arjun Jain,arjun.jain053@example.com,Waiting for owner
+LF054,Lost,Blue Hoodie,Blue,Hoodie,Lecture Hall 2,03-10-2026,Aanya Malhotra,aanya.malhotra054@example.com,Under review
+LF055,Lost,Blue Water bottle,Blue,Water bottle,Seminar room,27-09-2026,Meera Kapoor,meera.kapoor055@example.com,Reported
+LF056,Found,Wood Cricket bat,Wood,Cricket bat,"Library, 2nd floor",17-07-2026,Riya Jain,riya.jain056@example.com,Waiting for owner
+LF057,Found,White Power bank,White,Power bank,Bus stop near Gate 2,27-07-2026,Ananya Kumar,ananya.kumar057@example.com,Waiting for owner
+LF058,Found,Insulated Tiffin bag,Insulated,Tiffin bag,Design studio,18-09-2026,Aman Singh,aman.singh058@example.com,Waiting for owner
+LF059,Lost,White Power bank,White,Power bank,"Library, 1st floor",22-08-2026,Aman Kumar,aman.kumar059@example.com,Reported
+LF060,Lost,Brown strap Wristwatch,Brown strap,Wristwatch,Computer Lab 1,04-08-2026,Ananya Mehta,ananya.mehta060@example.com,Claimed
+LF061,Found,White Power bank,White,Power bank,Computer Lab 2,29-07-2026,Reyansh Kumar,reyansh.kumar061@example.com,Returned
+LF062,Lost,Pink Lunch box,Pink,Lunch box,Bus stop near Gate 2,04-07-2026,Arjun Patel,arjun.patel062@example.com,Reported
+LF063,Found,White Power bank,White,Power bank,Bus stop near Gate 1,14-08-2026,Priya Kapoor,priya.kapoor063@example.com,Waiting for owner
+LF064,Lost,Silver frame Spectacles,Silver frame,Spectacles,Seminar room,15-07-2026,Ishita Reddy,ishita.reddy064@example.com,Returned
+LF065,Lost,Black Calculator,Black,Calculator,Lecture Hall 1,15-09-2026,Kunal Kumar,kunal.kumar065@example.com,Reported
+LF066,Lost,Navy blue Umbrella,Navy blue,Umbrella,Seminar room,19-08-2026,Aditya Sharma,aditya.sharma066@example.com,Under review
+LF067,Lost,Black Sports shoes,Black,Sports shoes,Workshop,05-09-2026,Priya Mishra,priya.mishra067@example.com,Claimed
+LF068,Lost,Paperback Library book,Paperback,Library book,Lecture Hall 1,16-08-2026,Priya Kumar,priya.kumar068@example.com,Reported
+LF069,Lost,Red cover Textbook,Red cover,Textbook,Seminar room,01-10-2026,Nisha Chopra,nisha.chopra069@example.com,Reported
+LF070,Found,Black Umbrella,Black,Umbrella,"Block B, Room 112",28-09-2026,Dev Mehta,dev.mehta070@example.com,Claimed
+LF071,Lost,White Headphones,White,Headphones,Sports complex,17-09-2026,Myra Kapoor,myra.kapoor071@example.com,Reported
+LF072,Found,Silver Water bottle,Silver,Water bottle,Lecture Hall 1,27-07-2026,Sara Chopra,sara.chopra072@example.com,Returned
+LF073,Found,Black Glasses case,Black,Glasses case,Bus stop near Gate 2,26-08-2026,Kiara Jain,kiara.jain073@example.com,Waiting for owner
+LF074,Lost,Transparent case Engineering drawing set,Transparent case,Engineering drawing set,Library entrance,23-09-2026,Priya Chopra,priya.chopra074@example.com,Reported
+LF075,Lost,Red cover Textbook,Red cover,Textbook,Hostel common room,13-10-2026,Nisha Singh,nisha.singh075@example.com,Reported
+LF076,Lost,Black strap Wristwatch,Black strap,Wristwatch,"Library, 2nd floor",04-07-2026,Kiara Reddy,kiara.reddy076@example.com,Reported
+LF077,Found,White Power bank,White,Power bank,Seminar room,23-08-2026,Dev Mishra,dev.mishra077@example.com,Claimed
+LF078,Found,Black Sports shoes,Black,Sports shoes,"Block A, Room 101",21-08-2026,Yash Sharma,yash.sharma078@example.com,Waiting for owner
+LF079,Found,Metal compass Engineering drawing set,Metal compass,Engineering drawing set,Computer Lab 1,29-07-2026,Yash Malhotra,yash.malhotra079@example.com,Returned
+LF080,Lost,White Lab coat,White,Lab coat,Cafeteria,17-10-2026,Kunal Joshi,kunal.joshi080@example.com,Reported
+LF081,Found,Over-ear Headphones,Over-ear,Headphones,Seminar room,05-10-2026,Simran Mishra,simran.mishra081@example.com,Waiting for owner
+LF082,Found,Transparent case Engineering drawing set,Transparent case,Engineering drawing set,Workshop,15-10-2026,Riya Gupta,riya.gupta082@example.com,Waiting for owner
+LF083,Found,Hardcover Library book,Hardcover,Library book,Hostel common room,03-08-2026,Rahul Patel,rahul.patel083@example.com,Waiting for owner
+LF084,Found,Insulated Tiffin bag,Insulated,Tiffin bag,"Block A, Room 101",19-09-2026,Kabir Mishra,kabir.mishra084@example.com,Waiting for owner
+LF085,Found,Pink Lunch box,Pink,Lunch box,"Block B, Room 204",12-08-2026,Kabir Gupta,kabir.gupta085@example.com,Returned
+LF086,Found,Black Hoodie,Black,Hoodie,Main auditorium,27-09-2026,Kabir Mehta,kabir.mehta086@example.com,Returned
+LF087,Found,Black Umbrella,Black,Umbrella,"Library, 2nd floor",23-08-2026,Aanya Mehta,aanya.mehta087@example.com,Waiting for owner
+LF088,Lost,Transparent case Engineering drawing set,Transparent case,Engineering drawing set,Seminar room,18-10-2026,Vivaan Joshi,vivaan.joshi088@example.com,Claimed
+LF089,Found,Silver Water bottle,Silver,Water bottle,Science Block,05-10-2026,Simran Mehta,simran.mehta089@example.com,Returned
+LF090,Lost,Round frame Spectacles,Round frame,Spectacles,"Block A, Room 101",01-09-2026,Kiara Sharma,kiara.sharma090@example.com,Reported
+LF091,Found,White Laptop charger,White,Laptop charger,Computer Lab 1,01-10-2026,Aman Gupta,aman.gupta091@example.com,Returned
+LF092,Lost,Worn cover Textbook,Worn cover,Textbook,Sports complex,20-08-2026,Aarav Verma,aarav.verma092@example.com,Under review
+LF093,Lost,Black Pencil case,Black,Pencil case,Computer Lab 1,29-08-2026,Vivaan Kumar,vivaan.kumar093@example.com,Reported
+LF094,Found,Black Earbuds case,Black,Earbuds case,Hostel common room,13-08-2026,Aditya Jain,aditya.jain094@example.com,Returned
+LF095,Found,Slim stylus Drawing tablet pen,Slim stylus,Drawing tablet pen,Library entrance,15-10-2026,Tanya Malhotra,tanya.malhotra095@example.com,Waiting for owner
+LF096,Lost,Brown Wallet,Brown,Wallet,Library entrance,22-09-2026,Rahul Sharma,rahul.sharma096@example.com,Claimed
+LF097,Lost,Green Tiffin bag,Green,Tiffin bag,Student activity centre,26-07-2026,Rohan Singh,rohan.singh097@example.com,Reported
+LF098,Lost,Maroon Hoodie,Maroon,Hoodie,Computer Lab 2,11-09-2026,Aditya Jain,aditya.jain098@example.com,Reported
+LF099,Lost,Wood Cricket bat,Wood,Cricket bat,Student activity centre,08-10-2026,Nisha Verma,nisha.verma099@example.com,Reported
+LF100,Found,Purple Folder,Purple,Folder,Bus stop near Gate 2,12-09-2026,Vivaan Mehta,vivaan.mehta100@example.com,Under review
+LF101,Lost,White Sports shoes,White,Sports shoes,Parking area,14-09-2026,Sana Verma,sana.verma101@example.com,Claimed
+LF102,Lost,Black Sports shoes,Black,Sports shoes,Sports complex,10-10-2026,Diya Malhotra,diya.malhotra102@example.com,Claimed
+LF103,Found,Navy blue Umbrella,Navy blue,Umbrella,Maths classroom,09-07-2026,Aarav Kapoor,aarav.kapoor103@example.com,Claimed
+LF104,Lost,Black Umbrella,Black,Umbrella,Engineering Block lobby,25-08-2026,Simran Joshi,simran.joshi104@example.com,Under review
+LF105,Found,White Sports shoes,White,Sports shoes,Design studio,23-07-2026,Rahul Patel,rahul.patel105@example.com,Waiting for owner
+LF106,Found,Worn cover Textbook,Worn cover,Textbook,Lecture Hall 1,29-08-2026,Krish Patel,krish.patel106@example.com,Returned
+LF107,Lost,Brown Glasses case,Brown,Glasses case,Seminar room,05-08-2026,Neha Joshi,neha.joshi107@example.com,Reported
+LF108,Found,Transparent Folder,Transparent,Folder,"Library, 1st floor",13-08-2026,Arjun Gupta,arjun.gupta108@example.com,Waiting for owner
+LF109,Found,Blue and silver Lunch flask,Blue and silver,Lunch flask,"Block A, Room 204",11-10-2026,Riya Reddy,riya.reddy109@example.com,Waiting for owner
+LF110,Lost,Black Sports shoes,Black,Sports shoes,Computer Lab 2,05-09-2026,Tanya Mehta,tanya.mehta110@example.com,Reported
+LF111,Lost,Stainless steel Lunch flask,Stainless steel,Lunch flask,Lecture Hall 3,27-09-2026,Kiara Joshi,kiara.joshi111@example.com,Under review
+LF112,Lost,Black strap Wristwatch,Black strap,Wristwatch,"Block A, Room 101",07-08-2026,Sana Patel,sana.patel112@example.com,Reported
+LF113,Found,Over-ear Headphones,Over-ear,Headphones,Sports ground,30-08-2026,Aanya Mishra,aanya.mishra113@example.com,Waiting for owner
+LF114,Found,Silver frame Spectacles,Silver frame,Spectacles,Lecture Hall 2,28-09-2026,Aditya Singh,aditya.singh114@example.com,Waiting for owner
+LF115,Lost,Red USB drive,Red,USB drive,Cafeteria,10-08-2026,Neha Mishra,neha.mishra115@example.com,Under review
+LF116,Lost,Silver keys with keychain Keys,Silver keys with keychain,Keys,Lecture Hall 3,03-10-2026,Krish Jain,krish.jain116@example.com,Reported
+LF117,Lost,Navy blue Backpack,Navy blue,Backpack,Computer Lab 2,15-10-2026,Diya Gupta,diya.gupta117@example.com,Reported
+LF118,Lost,Pink Lunch box,Pink,Lunch box,"Library, 2nd floor",05-08-2026,Myra Patel,myra.patel118@example.com,Returned
+LF119,Found,White Sports shoes,White,Sports shoes,College garden,14-07-2026,Nisha Joshi,nisha.joshi119@example.com,Waiting for owner
+LF120,Found,Black Lunch flask,Black,Lunch flask,"Library, 2nd floor",24-07-2026,Manav Joshi,manav.joshi120@example.com,Waiting for owner
+LF121,Found,Silver USB drive,Silver,USB drive,Library entrance,01-09-2026,Priya Sharma,priya.sharma121@example.com,Claimed
+LF122,Found,Black Hoodie,Black,Hoodie,"Block A, Room 101",11-07-2026,Neha Mehta,neha.mehta122@example.com,Waiting for owner
+LF123,Lost,Worn cover Textbook,Worn cover,Textbook,Maths classroom,08-10-2026,Aman Joshi,aman.joshi123@example.com,Reported
+LF124,Found,Stainless steel Lunch box,Stainless steel,Lunch box,Sports complex,09-08-2026,Sara Mishra,sara.mishra124@example.com,Claimed
+LF125,Lost,Silver USB drive,Silver,USB drive,Bus stop near Gate 2,03-08-2026,Sana Gupta,sana.gupta125@example.com,Reported
+LF126,Lost,Black frame Spectacles,Black frame,Spectacles,Lecture Hall 1,01-07-2026,Sara Joshi,sara.joshi126@example.com,Reported
+LF127,Lost,Pink Lunch box,Pink,Lunch box,Parking area,06-08-2026,Manav Joshi,manav.joshi127@example.com,Reported
+LF128,Lost,Plastic Student ID card,Plastic,Student ID card,Hostel reception,03-08-2026,Krish Chopra,krish.chopra128@example.com,Claimed
+LF129,Found,Black strap Wristwatch,Black strap,Wristwatch,Sports ground,15-07-2026,Rohan Patel,rohan.patel129@example.com,Waiting for owner
+LF130,Lost,Black Drawing tablet pen,Black,Drawing tablet pen,Computer Lab 1,08-07-2026,Sara Mishra,sara.mishra130@example.com,Claimed
+LF131,Found,Slim stylus Drawing tablet pen,Slim stylus,Drawing tablet pen,Lecture Hall 2,16-07-2026,Yash Mehta,yash.mehta131@example.com,Claimed
+LF132,Found,Grey Calculator,Grey,Calculator,Library entrance,26-08-2026,Riya Mehta,riya.mehta132@example.com,Claimed
+LF133,Found,Hardcover Library book,Hardcover,Library book,Library entrance,04-07-2026,Priya Kapoor,priya.kapoor133@example.com,Waiting for owner
+LF134,Lost,10000 mAh label Power bank,10000 mAh label,Power bank,Bus stop near Gate 2,06-10-2026,Krish Sharma,krish.sharma134@example.com,Claimed
+LF135,Found,Green Tiffin bag,Green,Tiffin bag,Bus stop near Gate 1,05-09-2026,Aditya Gupta,aditya.gupta135@example.com,Waiting for owner
+LF136,Found,Blue Folder,Blue,Folder,Lecture Hall 3,12-07-2026,Arjun Kumar,arjun.kumar136@example.com,Waiting for owner
+LF137,Lost,Black Headphones,Black,Headphones,Lecture Hall 1,12-08-2026,Nisha Chopra,nisha.chopra137@example.com,Under review
+LF138,Lost,USB-C Laptop charger,USB-C,Laptop charger,Library entrance,28-08-2026,Arjun Verma,arjun.verma138@example.com,Reported
+LF139,Lost,Blue Tiffin bag,Blue,Tiffin bag,College garden,23-09-2026,Aanya Sharma,aanya.sharma139@example.com,Reported
+LF140,Found,Lavender Earbuds case,Lavender,Earbuds case,Hostel common room,18-09-2026,Reyansh Jain,reyansh.jain140@example.com,Waiting for owner
+LF141,Found,Black Wallet,Black,Wallet,Main auditorium,09-09-2026,Reyansh Mishra,reyansh.mishra141@example.com,Under review
+LF142,Lost,Blue and silver Lunch flask,Blue and silver,Lunch flask,Admin building lobby,19-09-2026,Yash Gupta,yash.gupta142@example.com,Claimed
+LF143,Lost,Stainless steel Lunch box,Stainless steel,Lunch box,Lecture Hall 1,09-09-2026,Simran Verma,simran.verma143@example.com,Reported
+LF144,Lost,White Lab coat,White,Lab coat,Workshop,02-09-2026,Ishaan Mishra,ishaan.mishra144@example.com,Under review
+LF145,Found,White Calculator,White,Calculator,"Block A, Room 101",30-08-2026,Rohan Mehta,rohan.mehta145@example.com,Waiting for owner
+LF146,Lost,Lavender Earbuds case,Lavender,Earbuds case,"Block A, Room 204",09-07-2026,Manav Mehta,manav.mehta146@example.com,Claimed
+LF147,Found,Hard-shell Glasses case,Hard-shell,Glasses case,"Library, 1st floor",14-10-2026,Nisha Kapoor,nisha.kapoor147@example.com,Waiting for owner
+LF148,Found,Transparent Folder,Transparent,Folder,Lecture Hall 2,20-07-2026,Diya Kumar,diya.kumar148@example.com,Waiting for owner
+LF149,Found,Round frame Spectacles,Round frame,Spectacles,Workshop,28-08-2026,Dev Mishra,dev.mishra149@example.com,Waiting for owner
+LF150,Lost,Spiral-bound Notebook,Spiral-bound,Notebook,Hostel common room,18-10-2026,Arjun Mishra,arjun.mishra150@example.com,Reported
+LF151,Found,Stainless steel Lunch flask,Stainless steel,Lunch flask,Bus stop near Gate 2,19-08-2026,Rahul Gupta,rahul.gupta151@example.com,Returned
+LF152,Lost,Blue and silver Lunch flask,Blue and silver,Lunch flask,Sports complex,03-09-2026,Ananya Kapoor,ananya.kapoor152@example.com,Reported
+LF153,Lost,Black Power bank,Black,Power bank,Workshop,06-09-2026,Tanya Gupta,tanya.gupta153@example.com,Reported
+LF154,Lost,Navy blue Umbrella,Navy blue,Umbrella,Lecture Hall 3,10-07-2026,Aditya Kumar,aditya.kumar154@example.com,Claimed
+LF155,Found,Worn cover Textbook,Worn cover,Textbook,Library entrance,22-09-2026,Manav Chopra,manav.chopra155@example.com,Returned
+LF156,Found,10000 mAh label Power bank,10000 mAh label,Power bank,Bus stop near Gate 1,10-08-2026,Neha Joshi,neha.joshi156@example.com,Returned
+LF157,Lost,10000 mAh label Power bank,10000 mAh label,Power bank,Library entrance,18-09-2026,Priya Patel,priya.patel157@example.com,Reported
+LF158,Found,Green Notebook,Green,Notebook,Hostel common room,13-07-2026,Manav Verma,manav.verma158@example.com,Claimed
+LF159,Found,White Lab coat,White,Lab coat,"Library, 2nd floor",04-07-2026,Meera Patel,meera.patel159@example.com,Waiting for owner
+LF160,Found,Black grip Cricket bat,Black grip,Cricket bat,"Block A, Room 101",19-07-2026,Krish Chopra,krish.chopra160@example.com,Waiting for owner
+LF161,Lost,Black strap Wristwatch,Black strap,Wristwatch,Library entrance,23-07-2026,Vivaan Reddy,vivaan.reddy161@example.com,Under review
+LF162,Found,Black Headphones,Black,Headphones,Main auditorium,13-09-2026,Rahul Patel,rahul.patel162@example.com,Waiting for owner
+LF163,Lost,White with name tag Lab coat,White with name tag,Lab coat,Lecture Hall 2,11-10-2026,Priya Malhotra,priya.malhotra163@example.com,Returned
+LF164,Found,Silver keys with keychain Keys,Silver keys with keychain,Keys,Sports complex,14-08-2026,Aanya Mishra,aanya.mishra164@example.com,Waiting for owner
+LF165,Found,White Calculator,White,Calculator,Science Block,26-07-2026,Ananya Singh,ananya.singh165@example.com,Returned
+LF166,Found,USB-C Laptop charger,USB-C,Laptop charger,"Block B, Room 112",12-09-2026,Nisha Sharma,nisha.sharma166@example.com,Under review
+LF167,Found,Slim stylus Drawing tablet pen,Slim stylus,Drawing tablet pen,Sports complex,02-07-2026,Neha Mishra,neha.mishra167@example.com,Returned
+LF168,Found,Navy blue Wallet,Navy blue,Wallet,Seminar room,15-10-2026,Neha Jain,neha.jain168@example.com,Under review
+LF169,Lost,Yellow Notebook,Yellow,Notebook,Computer Lab 2,20-09-2026,Priya Jain,priya.jain169@example.com,Under review
+LF170,Lost,Paperback Library book,Paperback,Library book,Cafeteria,19-09-2026,Rahul Sharma,rahul.sharma170@example.com,Returned
+LF171,Lost,Blue Lunch box,Blue,Lunch box,Engineering Block lobby,13-09-2026,Kabir Patel,kabir.patel171@example.com,Under review
+LF172,Found,Hard-shell Glasses case,Hard-shell,Glasses case,Computer Lab 2,23-07-2026,Myra Kumar,myra.kumar172@example.com,Waiting for owner
+LF173,Lost,Navy blue Backpack,Navy blue,Backpack,Workshop,02-08-2026,Kiara Jain,kiara.jain173@example.com,Claimed
+LF174,Found,Stainless steel Lunch box,Stainless steel,Lunch box,Cafeteria,11-10-2026,Kabir Gupta,kabir.gupta174@example.com,Waiting for owner
+LF175,Found,Green Tiffin bag,Green,Tiffin bag,Hostel reception,17-10-2026,Kabir Jain,kabir.jain175@example.com,Claimed
+LF176,Found,Black Laptop charger,Black,Laptop charger,Cafeteria,07-09-2026,Priya Mishra,priya.mishra176@example.com,Waiting for owner
+LF177,Found,White Headphones,White,Headphones,Bus stop near Gate 1,14-10-2026,Ananya Chopra,ananya.chopra177@example.com,Under review
+LF178,Lost,Spiral-bound Notebook,Spiral-bound,Notebook,Seminar room,18-09-2026,Arjun Reddy,arjun.reddy178@example.com,Returned
+LF179,Found,Green Notebook,Green,Notebook,"Block B, Room 112",28-09-2026,Ananya Gupta,ananya.gupta179@example.com,Claimed
+LF180,Found,Black Wallet,Black,Wallet,Cafeteria,02-09-2026,Riya Malhotra,riya.malhotra180@example.com,Waiting for owner
+LF181,Found,Maroon Hoodie,Maroon,Hoodie,Bus stop near Gate 2,17-08-2026,Yash Malhotra,yash.malhotra181@example.com,Under review
+LF182,Lost,Navy blue Umbrella,Navy blue,Umbrella,Bus stop near Gate 1,23-08-2026,Kiara Reddy,kiara.reddy182@example.com,Reported
+LF183,Lost,Black Umbrella,Black,Umbrella,Engineering Block lobby,27-09-2026,Reyansh Singh,reyansh.singh183@example.com,Reported
+LF184,Lost,Black Power bank,Black,Power bank,Engineering Block lobby,26-09-2026,Rahul Kumar,rahul.kumar184@example.com,Reported
+LF185,Found,Brown Wallet,Brown,Wallet,Cafeteria,25-07-2026,Simran Joshi,simran.joshi185@example.com,Under review
+LF186,Lost,Plastic Student ID card,Plastic,Student ID card,Bus stop near Gate 1,21-09-2026,Aarav Sharma,aarav.sharma186@example.com,Under review
+LF187,Lost,Brown strap Wristwatch,Brown strap,Wristwatch,Hostel reception,17-07-2026,Kabir Kapoor,kabir.kapoor187@example.com,Under review
+LF188,Lost,Insulated Tiffin bag,Insulated,Tiffin bag,Computer Lab 2,14-09-2026,Sana Kumar,sana.kumar188@example.com,Claimed
+LF189,Lost,Green Tiffin bag,Green,Tiffin bag,College garden,05-08-2026,Rohan Malhotra,rohan.malhotra189@example.com,Returned
+LF190,Lost,Black Calculator,Black,Calculator,College garden,23-09-2026,Aarav Kumar,aarav.kumar190@example.com,Reported
+LF191,Found,Black strap Wristwatch,Black strap,Wristwatch,Computer Lab 1,03-07-2026,Rohan Mishra,rohan.mishra191@example.com,Waiting for owner
+LF192,Lost,Navy blue Umbrella,Navy blue,Umbrella,Library entrance,04-10-2026,Neha Kumar,neha.kumar192@example.com,Reported
+LF193,Found,Black Backpack,Black,Backpack,"Block A, Room 101",03-09-2026,Meera Mishra,meera.mishra193@example.com,Under review
+LF194,Found,Silver metal strap Wristwatch,Silver metal strap,Wristwatch,Bus stop near Gate 1,28-08-2026,Meera Joshi,meera.joshi194@example.com,Under review
+LF195,Found,Black Power bank,Black,Power bank,Cafeteria,26-09-2026,Aman Joshi,aman.joshi195@example.com,Waiting for owner
+LF196,Found,White Student ID card,White,Student ID card,Main auditorium,16-09-2026,Aditya Reddy,aditya.reddy196@example.com,Waiting for owner
+LF197,Found,Patterned Pencil case,Patterned,Pencil case,Admin building lobby,18-08-2026,Reyansh Malhotra,reyansh.malhotra197@example.com,Waiting for owner
+LF198,Lost,Red cover Textbook,Red cover,Textbook,Parking area,10-10-2026,Rahul Chopra,rahul.chopra198@example.com,Reported
+LF199,Lost,Transparent case Engineering drawing set,Transparent case,Engineering drawing set,Lecture Hall 2,25-08-2026,Aanya Kumar,aanya.kumar199@example.com,Claimed
+LF200,Found,Slim stylus Drawing tablet pen,Slim stylus,Drawing tablet pen,Design studio,23-08-2026,Aanya Kumar,aanya.kumar200@example.com,Waiting for owner
